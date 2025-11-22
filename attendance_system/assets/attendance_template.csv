@@ -1,0 +1,14 @@
+ID,Name,Email,Status
+1,Juan Dela Cruz,juan@example.com,Present
+2,Maria Santos,maria@example.com,Present
+3,Pedro Reyes,pedro@example.com,Absent
+4,Ana Garcia,ana@example.com,Present
+5,Jose Ramos,jose@example.com,Late
+6,Isabella Lopez,isabella@example.com,Present
+7,Carlos Mendoza,carlos@example.com,Absent
+8,Rosa Fernandez,rosa@example.com,Present
+
+# Notes:
+# - Keep the header row as-is: ID, Name, Email, Status
+# - You can open this CSV in Excel and save as .xlsx before importing.
+# - The Masterlist importer looks for columns named 'ID' or 'id' and 'Name' or 'name'.
